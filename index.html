@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Typing Code</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+      <audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+    <canvas id="fx"></canvas>
+    <div id="mood"></div>
+    <div id="flash"></div>
+    <div id="cam"><div id="stage"></div></div>
+    <div class="grain"></div>
+    <div class="vig"></div>
+    <div class="bar top"></div>
+    <div class="bar bot">
+    </div>
+    <div class="hint" id="hint">klik di mana saja untuk ulang</div>
+    <div id="start">
+      <!-- <p>layar penuh + suara ketikan</p> -->
+      <button id="go-sound">▶ mulai (dengan suara)</button>
+      <button id="go-mute" class="ghost">mulai tanpa suara</button>
+      <!--|<button id="go-edit" class="ghost">edit teks</button>-->
+      <div id="ed">
+        <textarea
+          id="ta"
+          spellcheck="false"
+          placeholder="satu baris = satu baris animasi"
+        ></textarea>
+        <button id="save">simpan</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
